@@ -21,7 +21,7 @@ include 'koneksi.php';
         }
 
         th {
-            background-color: #F4c2c2 
+            background-color: #F4c2c2;
             color: white; 
         }
     </style>
@@ -34,6 +34,7 @@ include 'koneksi.php';
             <th>ID</th>
             <th>Username</th>
             <th>Role</th>
+            <th>Aksi</th>
         </tr>
 
         <?php
@@ -46,6 +47,9 @@ include 'koneksi.php';
             <td><?php echo $baris['id_user']; ?></td>
             <td><?php echo $baris['username']; ?></td>
             <td><?php echo $baris['role']; ?></td>
+            <td>
+             <a href="hapus.php?id=<?php echo $baris['id_user']; ?>" onlick="return confirm('Yakin ingin menghapus data ini?')">Hapus</a>
+            </td>
         </tr>
 <?php
 }
