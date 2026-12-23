@@ -28,6 +28,7 @@ include 'koneksi.php';
 </head>
 <body>
     <h2>Daftar Pengguna Sistem RPL</h2>
+    <a href="tambah_user.php">Tambah User</a>
 
     <table>
         <tr>
@@ -48,7 +49,8 @@ include 'koneksi.php';
             <td><?php echo $baris['username']; ?></td>
             <td><?php echo $baris['role']; ?></td>
             <td>
-             <a href="hapus.php?id=<?php echo $baris['id_user']; ?>" onlick="return confirm('Yakin ingin menghapus data ini?')">Hapus</a>
+                <a href="edit_user.php?id_user=<?php echo $baris['id_user']; ?>">Edit</a>
+                <a href="hapus.php?id_user=<?php echo $baris['id_user']; ?>" onlick="return confirm('Yakin ingin menghapus data ini?')">Hapus</a>
             </td>
         </tr>
 <?php
